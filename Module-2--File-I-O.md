@@ -112,7 +112,7 @@ To read data from a file, we use the FileInputStream class. Here's an example of
 
 In the above example, we create an instance of the FileInputStream class to read data from a file named input.txt. We read data from the file byte by byte and display it on the console.
 
-## ***Writing Data to a File***
+###  **Writing Data to a File**
 To write data to a file, we use the FileOutputStream class. Here's an example of writing data to a file:
 
 
