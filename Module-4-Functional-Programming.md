@@ -1,0 +1,16 @@
+# Functional Programming
+Functional programming is a programming paradigm that emphasizes the use of functions to perform computations. In functional programming, functions are treated as first-class values, meaning they can be assigned to variables, passed as arguments to other functions, and returned as results from functions. This allows for a more declarative and concise style of programming that is often more expressive and easier to reason about than imperative or object-oriented programming.
+
+One of the key features of functional programming is the use of **pure functions**. A pure function is a function that always returns the same output given the same inputs and has no side effects. That is, it does not modify any variables or data outside of its scope. Pure functions are easier to reason about and test, and can be safely run in parallel without fear of race conditions or other synchronization issues.
+
+Another important concept in functional programming is **immutability**. Immutability refers to the idea that once a value is created, it cannot be changed. This allows for safer and more predictable code, as changes to data can only occur through the creation of new values. Immutability is often used in conjunction with pure functions, as it ensures that the same input will always produce the same output, regardless of when or where it is run.
+
+**Higher-order functions** are another important concept in functional programming. A higher-order function is a function that takes one or more functions as arguments or returns a function as its result. This allows for greater abstraction and modularity in code, as functions can be composed together in different ways to solve complex problems.
+
+**Recursion** is the process of calling a function from within itself. This is a powerful technique for solving certain types of problems, such as traversing nested data structures. Recursion is often used in conjunction with functional programming, as it allows for the creation of elegant and concise solutions to complex problems.
+
+**Closures** are another important concept in functional programming. A closure is a function that has access to variables in its surrounding lexical scope, even after that scope has been exited. Closures are often used for creating higher-order functions and implementing stateful behavior in a functional programming style.
+
+**Monads** are a concept from category theory that are used in functional programming to encapsulate computations that have side effects, such as reading from or writing to a database. Monads provide a way to sequence these computations in a predictable and composable way, while still maintaining the purity and immutability of the rest of the program.
+
+In summary, functional programming is a programming paradigm that emphasizes the use of functions and immutable values to create concise and expressive code. Important concepts in functional programming include pure functions, immutability, higher-order functions, recursion, closures, and monads. These concepts are essential for understanding and writing functional code on platforms like GitHub, and can be used to create powerful and elegant solutions to complex problems.
