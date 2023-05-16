@@ -44,7 +44,7 @@ Example:
 
   `"age": 21,`
 
-  `"isIntern": true,`
+`  "isIntern": true,`
 
   `"address": null`
 
@@ -62,9 +62,9 @@ Example:
 
   `"address": {`
 
-    `"street": "123, Tilak Nagar",`
+`    "street": "123, Tilak Nagar",`
 
-    `"city": "Indore"`
+`    "city": "Indore"`
 
   `},`
 
@@ -87,12 +87,17 @@ There are the following operations in Jolt
 
 The basic syntax for the shift operation in Jolt is as follows:
 
-{
-  "operation": "shift",
-  "spec": {
-    "sourceField": "destinationField"
-  }
-}
+`{`
+
+  `"operation": "shift",`
+
+  `"spec": {`
+
+    `"sourceField": "destinationField"`
+
+  `}`
+
+`}`
 
 **2. Default:** The default operator in Jolt is a powerful feature that allows you to set default values for fields in the output JSON. It ensures that if a field is missing in the input JSON, a default value is assigned to it in the output JSON during the transformation process. The default operator is useful for handling cases where you want to provide fallback values or ensure consistent structure and values in the output JSON.
 
@@ -104,7 +109,7 @@ The syntax for using the default operator in Jolt is as follows:
 
   `"spec": {`
 
-    `"field": "defaultValue"`
+`    "field": "defaultValue"`
 
   `}`
 
@@ -120,10 +125,64 @@ The syntax for using the remove operation in Jolt is as follows:
 
   `"spec": {`
 
-    `"field": ""`
+`    "field": ""`
+
+  `}`
+
+`}`
+
+**4. Sort: **The sort operation in Jolt allows you to reorder elements within JSON arrays based on specific criteria. It is a useful operation when you want to sort array elements alphabetically, numerically, or using custom rules. The sort operation enables you to organize array data in a desired order within the output JSON structure.
+
+The syntax for using the sort operation in Jolt is as follows:
+
+`{`
+
+`  "operation": "sort",`
+
+  `"spec": {`
+
+`    "field": "asc"`
 
   `}`
 
 `}`
 
 
+**5. Cardinality** The cardinality operation in Jolt allows you to derive insights into the size and structure of JSON data. It provides information about the occurrence and frequency of fields, arrays, and objects within the input JSON. The cardinality operation is useful for data analysis, validation, and understanding the composition of JSON data.
+
+The syntax for using the cardinality operation in Jolt is as follows:
+
+`{`
+
+  `"operation": "cardinality",`
+
+  `"spec": {`
+
+`    "field": "resultField"`
+
+`  }`
+
+`}`
+
+
+**6. modify-default-beta: **The modify-default-beta operation in Jolt is a powerful feature that allows you to modify specific fields in the input JSON based on certain conditions. It provides flexibility in transforming data by modifying existing values or setting default values for fields. This operation is particularly useful when you want to apply custom logic to modify field values in the output JSON during the transformation process.
+
+The syntax for using the modify-default-beta operation in Jolt is as follows:
+
+`{`
+
+  `"operation": "modify-default-beta",`
+
+  `"spec": {`
+
+`    "field": {`
+
+`      "default": "defaultValue",`
+
+`      "operation": "operationValue"`
+
+`    }`
+
+  `}`
+
+`}`
