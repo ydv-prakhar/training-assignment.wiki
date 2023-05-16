@@ -186,3 +186,26 @@ The syntax for using the modify-default-beta operation in Jolt is as follows:
   `}`
 
 `}`
+
+**7. modify-overwrite-beta: ** The modify-default-beta operation in Jolt is a powerful feature that allows you to modify specific fields in the input JSON based on certain conditions. It provides flexibility in transforming data by modifying existing values or setting default values for fields. This operation is particularly useful when you want to apply custom logic to modify field values in the output JSON during the transformation process.
+
+The syntax for using the modify-default-beta operation in Jolt is as follows:
+
+`{`
+
+  `"operation": "modify-default-beta",`
+
+  `"spec": {`
+
+    `"field": {`
+
+      `"default": "defaultValue",`
+
+      `"operation": "operationValue"`
+
+    `}`
+
+  `}`
+
+`}`
+
