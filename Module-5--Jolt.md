@@ -202,3 +202,58 @@ The syntax for using the modify-default-beta operation in Jolt is as follows:
   `}`
 
 `}`
+
+## Wildcards in Jolt
+There are the following wildcards in Jolt
+* & (ampersand):RHS
+* \* (asterisk): LHS
+* @: LHS and RHS
+* $: LHS
+* #: LHS and RHS
+* |: LHS
+
+### & 
+It uses the content of what is declared in the LHS to compose the structure of the output JSON, without the need to make this content explicit in the transformation. This wildcard is based on the navigation made during the transformation.
+
+We have a JSON that contains Student's data:
+
+{
+  "name": "Prakhar",
+  "email": "Prakhar@gmail.com"
+}
+
+And we need this data in an object called "student":
+
+> {
+
+>   "student": {
+
+>     "name": "Prakhar",
+
+>     "email": "Prakhar@gmail.com"
+
+>   }
+
+> }
+
+Our transformation will be:
+
+> [
+
+>   {
+
+>     "operation": "shift",
+
+>     "spec": {
+
+>       "name": "student.&",
+
+>       "email": "student.&"
+
+>     }
+
+>   }
+
+> ]
+
+### *
