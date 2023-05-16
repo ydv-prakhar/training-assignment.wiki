@@ -257,3 +257,185 @@ Our transformation will be:
 > ]
 
 ### *
+References all fields and objects in a JSON without having to make their names explicit in the transformation.
+
+Let's say we have the following input JSON:
+
+> {
+
+>   "employees": [
+
+>     {
+
+>       "name": "John",
+
+>       "age": 30
+
+>     },
+
+>     {
+
+>       "name": "Jane",
+
+>       "age": 25
+
+>     },
+
+>     {
+
+>       "name": "Mike",
+
+>       "age": 35
+
+>     }
+
+>   ]
+
+> }
+
+
+And we want to transform it using Jolt to only keep the "name" fields. We can use the * wildcard to target all elements within the "employees" array and extract only the "name" field.
+
+The Jolt transformation specification would be:
+
+> [
+
+>   {
+
+>     "operation": "shift",
+
+>     "spec": {
+
+>       "employees": {
+
+>         "*": {
+
+>           "name": "[&1].name"
+
+>         }
+
+>       }
+
+>     }
+
+>   }
+
+> ]
+
+
+### @
+References the value of a field or object contained in the input JSON, but has different effects depending on its usage.
+
+We have a JSON containing isolated Product's information:
+
+> {  
+
+>     "key": "code",  
+
+>     "value": "123-ABC"
+
+> }
+
+And we need to group them into a "product" object, relating the "key" field to the "value" field:
+
+> {  
+
+>     "product": {    
+
+>         "code": "123-ABC"  
+
+>     }
+
+> }
+
+Our transformation will be:
+
+> [
+
+>   {
+
+>     "operation": "shift",
+
+>     "spec": {
+
+>       "value": "product.@(1,key)"
+
+>     }
+
+>   }
+
+> ]
+
+
+### | (pipe)
+It allows referencing multiple fields or objects of an input JSON so that, regardless of the name of the field or object, its value is allocated to the same destination in the output JSON.
+
+We have an input JSON containing customer data:
+
+`{`
+
+  `"customer": {`
+
+    `"fullName": "Customer Example",`
+
+    `"email": "customer-example@email.com"`
+
+  `}`
+
+`}`
+
+And we need a JSON of the following structure:
+
+`{`
+
+  `"customer": {`
+
+    `"name": "Customer Example",`
+
+    `"email": "customer-example@email.com"`
+
+  `}`
+
+`}`
+
+This is the transformation that we will use
+`[`
+
+  `{`
+
+    `"operation": "shift",`
+
+    `"spec": {`
+
+      `"customer": {`
+
+        `"fullName|customerName": "customer.nome",`
+
+        `"email": "customer.&"`
+
+      `}`
+
+    `}`
+
+  `}`
+
+`]`
+
+## Functions in Jolt
+There are following functions in Jolt
+
+* String
+
+toLower, toUpper, concat, join, split, substring, trim, leftPad and rightPad
+
+* Number
+
+min, max, abs, avg, intSum, doubleSum, longSum, intSubtract, doubleSubtract, longSubtract, divide and divideAndRound
+
+* Type
+
+toInteger, toDouble, toLong, toBoolean, toString, recursivelySquashNulls, squashNulls, size
+
+* List
+
+firstElement, lastElement, elementAt, toList, sort
