@@ -131,7 +131,7 @@ The syntax for using the remove operation in Jolt is as follows:
 
 `}`
 
-**4. Sort: **The sort operation in Jolt allows you to reorder elements within JSON arrays based on specific criteria. It is a useful operation when you want to sort array elements alphabetically, numerically, or using custom rules. The sort operation enables you to organize array data in a desired order within the output JSON structure.
+**4. Sort:** The sort operation in Jolt allows you to reorder elements within JSON arrays based on specific criteria. It is a useful operation when you want to sort array elements alphabetically, numerically, or using custom rules. The sort operation enables you to organize array data in a desired order within the output JSON structure.
 
 The syntax for using the sort operation in Jolt is as follows:
 
@@ -165,7 +165,7 @@ The syntax for using the cardinality operation in Jolt is as follows:
 `}`
 
 
-**6. modify-default-beta: **The modify-default-beta operation in Jolt is a powerful feature that allows you to modify specific fields in the input JSON based on certain conditions. It provides flexibility in transforming data by modifying existing values or setting default values for fields. This operation is particularly useful when you want to apply custom logic to modify field values in the output JSON during the transformation process.
+**6. modify-default-beta:** The modify-default-beta operation in Jolt is a powerful feature that allows you to modify specific fields in the input JSON based on certain conditions. It provides flexibility in transforming data by modifying existing values or setting default values for fields. This operation is particularly useful when you want to apply custom logic to modify field values in the output JSON during the transformation process.
 
 The syntax for using the modify-default-beta operation in Jolt is as follows:
 
