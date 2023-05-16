@@ -72,3 +72,58 @@ Example:
 
 `}`
 
+## Operations in Jolt
+There are the following operations in Jolt
+
+1. shift
+2. default
+3. remove
+4. sort
+5. cardinality
+6. modify-default-beta
+7. modify-overwrite-beta
+
+**1. Shift:** The shift operation is a fundamental and powerful operation in Jolt for transforming JSON data. It enables you to move and transform data from the input JSON to the output JSON, using JSON Path expressions to define source and destination fields. The shift operation allows you to rename fields, extract values, create new fields, and perform various other data manipulations during the transformation process.
+
+The basic syntax for the shift operation in Jolt is as follows:
+
+{
+  "operation": "shift",
+  "spec": {
+    "sourceField": "destinationField"
+  }
+}
+
+**2. Default:** The default operator in Jolt is a powerful feature that allows you to set default values for fields in the output JSON. It ensures that if a field is missing in the input JSON, a default value is assigned to it in the output JSON during the transformation process. The default operator is useful for handling cases where you want to provide fallback values or ensure consistent structure and values in the output JSON.
+
+The syntax for using the default operator in Jolt is as follows: 
+
+`{`
+
+  `"operation": "default",`
+
+  `"spec": {`
+
+    `"field": "defaultValue"`
+
+  `}`
+
+`}`
+
+**3. Remove:** The remove operation in Jolt allows you to selectively remove specific fields or elements from the input JSON during the transformation process. It is a useful operation when you want to exclude certain parts of the JSON data from the output JSON structure. The remove operation enables you to shape the output JSON by eliminating unwanted fields or elements.
+
+The syntax for using the remove operation in Jolt is as follows:
+
+`{`
+
+  `"operation": "remove",`
+
+  `"spec": {`
+
+    `"field": ""`
+
+  `}`
+
+`}`
+
+
