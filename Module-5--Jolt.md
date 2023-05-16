@@ -193,19 +193,12 @@ The syntax for using the modify-default-beta operation in Jolt is as follows:
 
 `{`
 
-  `"operation": "modify-default-beta",`
+  `"operation": "modify-overwrite-beta",`
 
   `"spec": {`
 
-`    `"field": {`
-
-`      "default": "defaultValue",`
-
-`      "operation": "operationValue"`
-
-`    }`
+    `"field": "newValue"`
 
   `}`
 
 `}`
-
