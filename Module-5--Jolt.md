@@ -197,7 +197,7 @@ The syntax for using the modify-default-beta operation in Jolt is as follows:
 
   `"spec": {`
 
-    `"field": "newValue"`
+`    "field": "newValue"`
 
   `}`
 
